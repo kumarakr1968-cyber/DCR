@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">நாள் குறிப்புகள்</string>
+    <string name="app_subtitle">Day Notes Calendar</string>
+    <string name="action_today">இன்று</string>
+    <string name="action_today_en">Today</string>
+    <string name="nav_calendar">நாட்காட்டி</string>
+    <string name="nav_calendar_en">Calendar</string>
+    <string name="nav_notes">குறிப்புகள்</string>
+    <string name="nav_notes_en">Notes</string>
+
+    <string name="calendar_select_hint">ஒரு நாளைத் தேர்வு செய்யுங்கள் · Select a day</string>
+    <string name="calendar_view_month">மாதம் · Month</string>
+    <string name="calendar_view_week">வாரம் · Week</string>
+    <string name="cd_previous_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_previous_week">Previous week</string>
+    <string name="cd_next_week">Next week</string>
+    <string name="cd_app_logo">Naal Kurippugal app emblem</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_empty_notes">Illustration of an open notebook and pen</string>
+    <string name="cd_note_saved_badge">Has saved note</string>
+    <string name="cd_delete_note">Delete note</string>
+    <string name="cd_toggle_view">Toggle month or week view</string>
+
+    <string name="legend_has_note">குறிப்பு உள்ளது · Has a note</string>
+    <string name="legend_selected">தேர்ந்தெடுத்த நாள் · Selected</string>
+    <string name="legend_today">இன்று · Today</string>
+
+    <string name="note_selected_day_label">தேர்ந்தெடுத்த நாள்</string>
+    <string name="note_prompt_label">இன்றைய குறிப்பு · What are you doing?</string>
+    <string name="note_placeholder">இந்த நாளில் என்ன செய்கிறீர்கள்?\nWrite your plans, activities or memories here…</string>
+    <string name="note_save_hint">குறிப்பைச் சேமிக்க Save Notes அழுத்தவும் · Tap Save to keep your note.</string>
+    <string name="note_unsaved_hint">சேமிக்கப்படாத மாற்றங்கள் · Unsaved changes</string>
+    <string name="action_save_notes">குறிப்பு சேமிக்கவும் · Save Notes</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_undo">மீளமை · Undo</string>
+    <string name="status_saved">சேமிக்கப்பட்டது · Saved successfully</string>
+    <string name="status_cleared">குறிப்பு நீக்கப்பட்டது · Note cleared</string>
+    <string name="status_restored">மீளமைக்கப்பட்டது · Note restored</string>
+    <string name="status_error_save">சேமிக்க முடியவில்லை · Could not save note</string>
+    <string name="status_saved_at_prefix">சேமித்தது · Saved</string>
+
+    <string name="privacy_footer">குறிப்புகள் இந்த சாதனத்தில் மட்டுமே சேமிக்கப்படும் · Saved on this device</string>
+
+    <string name="notes_screen_title">எல்லா குறிப்புகளும்</string>
+    <string name="notes_screen_subtitle">All saved day notes</string>
+    <string name="notes_search_placeholder">தேடுங்கள் · Search by keyword or date…</string>
+    <string name="notes_empty_title">இன்னும் குறிப்புகள் இல்லை</string>
+    <string name="notes_empty_body">No notes saved yet. Tap any date on the calendar and write your plans, activities, or memories.</string>
+    <string name="notes_no_results_title">பொருத்தமான குறிப்பு இல்லை</string>
+    <string name="notes_no_results_body">Try searching with a different word, month name, or date.</string>
+    <string name="notes_go_to_calendar">நாட்காட்டிக்குச் செல் · Open Calendar</string>
+    <string name="notes_count_label">%1$d குறிப்புகள் · %1$d notes</string>
+    <string name="notes_count_single">1 குறிப்பு · 1 note</string>
+</resources>

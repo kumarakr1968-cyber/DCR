@@ -1,0 +1,6 @@
+{
+  "name": "நாள் குறிப்புகள்",
+  "description": "Bilingual Tamil and English day notes calendar saved privately on your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
